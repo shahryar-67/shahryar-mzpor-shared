@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="رزرو نوبت آرایشگاه هنر جو؛ انتخاب خدمت، روز و ساعت در چند مرحلهٔ ساده.">
+  <title>رزرو نوبت | هنر جو</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="booking-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="هنر جو، خانه"><span class="brand-mark" aria-hidden="true">هـ</span><span><strong>هنر جو</strong><small>آرایشگاه مردانه</small></span></a>
+    <nav class="main-nav" aria-label="منوی اصلی"><a href="index.html#services">خدمات و قیمت</a><a href="index.html#about">دربارهٔ ما</a><a href="index.html#visit">اطلاعات مراجعه</a><a href="booking.html" aria-current="page">رزرو نوبت</a></nav>
+    <a class="header-book" href="tel:02188991234">تماس با سالن <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-label="بازکردن منو" aria-expanded="false">☰</button>
+  </header>
+
+  <main class="booking-main">
+    <section class="booking-heading wrap">
+      <div><a class="back-home" href="index.html">← بازگشت به هنر جو</a><p class="kicker"><span></span> رزرو آنلاین</p><h1>نوبتت را با <em>آرامش</em> انتخاب کن.</h1><p>چند انتخاب ساده تا یک نوبت مرتب؛ همهٔ جزئیات را پیش از پایان می‌بینی.</p></div>
+      <div class="booking-heading-note"><span class="note-icon">✓</span><span><strong>بدون پرداخت آنلاین</strong><small>زمان و خدمتت را همین‌جا انتخاب کن</small></span></div>
+    </section>
+
+    <section class="booking-shell wrap" aria-label="مراحل رزرو">
+      <div class="booking-progress" aria-label="مراحل">
+        <div class="progress-step is-active" data-progress="1"><span>۱</span><small>انتخاب خدمت</small></div><i></i>
+        <div class="progress-step" data-progress="2"><span>۲</span><small>روز و ساعت</small></div><i></i>
+        <div class="progress-step" data-progress="3"><span>۳</span><small>اطلاعات شما</small></div><i></i>
+        <div class="progress-step" data-progress="4"><span>۴</span><small>مرور نهایی</small></div>
+      </div>
+
+      <div class="booking-grid">
+        <div class="wizard-card">
+          <form id="bookingWizard" novalidate>
+            <section class="wizard-panel is-active" data-step="1">
+              <div class="panel-heading"><div><span class="eyebrow">مرحلهٔ اول از چهار</span><h2>چه خدمتی می‌خواهی؟</h2><p>مدت و هزینهٔ هر گزینه را همین‌جا ببین.</p></div><span class="panel-count">۰۱</span></div>
+              <div class="booking-services">
+                <label class="booking-service"><input type="radio" name="service" value="hair"><span class="service-icon">م</span><span class="booking-service-copy"><strong>کوتاهی و استایل مو</strong><small>مشاوره، کوتاهی و حالت‌دهی متناسب با چهره</small></span><span class="service-detail"><b>۴۵ دقیقه</b><strong>۲۸۰٬۰۰۰ <small>تومان</small></strong></span><span class="radio-mark"></span></label>
+                <label class="booking-service"><input type="radio" name="service" value="beard"><span class="service-icon">ر</span><span class="booking-service-copy"><strong>اصلاح و فرم‌دهی ریش</strong><small>مرتب‌سازی خطوط و فرم‌دهی دقیق</small></span><span class="service-detail"><b>۳۰ دقیقه</b><strong>۱۸۰٬۰۰۰ <small>تومان</small></strong></span><span class="radio-mark"></span></label>
+                <label class="booking-service"><input type="radio" name="service" value="combo"><span class="service-icon">هـ</span><span class="booking-service-copy"><strong>پکیج کامل مو و ریش</strong><small>یک نوبت کامل برای استایل هماهنگ</small></span><span class="service-detail"><b>۷۵ دقیقه</b><strong>۴۲۰٬۰۰۰ <small>تومان</small></strong></span><span class="radio-mark"></span></label>
+              </div>
+              <p class="step-error" aria-live="polite"></p>
+              <div class="wizard-actions"><span class="secure-note">قیمت نهایی پیش از تأیید نمایش داده می‌شود.</span><button class="button button-dark next-step" type="button">ادامه <span>←</span></button></div>
+            </section>
+
+            <section class="wizard-panel" data-step="2" hidden>
+              <div class="panel-heading"><div><span class="eyebrow">مرحلهٔ دوم از چهار</span><h2>چه روزی برات بهتره؟</h2><p>یکی از روزها و ساعت‌های در دسترس را انتخاب کن.</p></div><span class="panel-count">۰۲</span></div>
+              <div class="calendar-head"><button type="button" class="date-scroll" id="datePrev" aria-label="روزهای قبل">›</button><div><strong id="calendarMonth"></strong><small>تا ۱۰ روز آینده</small></div><button type="button" class="date-scroll" id="dateNext" aria-label="روزهای بعد">‹</button></div>
+              <div class="date-list" id="dateList" aria-label="انتخاب روز"></div>
+              <div class="slot-heading"><strong>ساعت‌های قابل انتخاب</strong><span>به وقت تهران</span></div>
+              <div class="slot-list" id="slotList"></div>
+              <p class="step-error" aria-live="polite"></p>
+              <div class="wizard-actions"><button class="button button-light previous-step" type="button">قبلی <span>→</span></button><span class="secure-note">برای هماهنگی، اطلاعات تماس در مرحلهٔ بعد گرفته می‌شود.</span><button class="button button-dark next-step" type="button">ادامه <span>←</span></button></div>
+            </section>
+
+            <section class="wizard-panel" data-step="3" hidden>
+              <div class="panel-heading"><div><span class="eyebrow">مرحلهٔ سوم از چهار</span><h2>راه ارتباط با تو؟</h2><p>اطلاعاتت را برای تکمیل پیش‌نمایش وارد کن.</p></div><span class="panel-count">۰۳</span></div>
+              <div class="customer-fields">
+                <label>نام و نام خانوادگی<input name="name" type="text" autocomplete="name" placeholder="مثلاً شهریار احمدی" required></label>
+                <label>شمارهٔ موبایل<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="۰۹۱۲ ۱۲۳ ۴۵۶۷" required></label>
+                <label class="full-field">توضیح برای آرایشگر <small>اختیاری</small><textarea name="note" rows="3" placeholder="اگر مدل خاصی مدنظرت است، اینجا بنویس…"></textarea></label>
+              </div>
+              <div class="privacy-note"><span>◉</span><p>در نسخهٔ نمایشی اطلاعاتی ارسال یا ذخیره نمی‌شود. فرم به سامانهٔ واقعی متصل نیست.</p></div>
+              <p class="step-error" aria-live="polite"></p>
+              <div class="wizard-actions"><button class="button button-light previous-step" type="button">قبلی <span>→</span></button><span class="secure-note">یک قدم تا مرور نهایی</span><button class="button button-dark next-step" type="button">مرور نوبت <span>←</span></button></div>
+            </section>
+
+            <section class="wizard-panel" data-step="4" hidden>
+              <div class="panel-heading"><div><span class="eyebrow">مرحلهٔ چهارم از چهار</span><h2>همه‌چیز درست است؟</h2><p>جزئیات نوبت را بررسی کن و پیش‌نمایش را ببین.</p></div><span class="panel-count">۰۴</span></div>
+              <div class="review-card" id="reviewCard"></div>
+              <div class="review-disclaimer"><strong>پیش‌نمایش رزرو</strong><p>این سایت هنوز به سامانهٔ سالن متصل نیست؛ با زدن دکمهٔ زیر نوبت واقعی ثبت یا برای سالن ارسال نمی‌شود.</p></div>
+              <p class="step-error" aria-live="polite"></p>
+              <div class="wizard-actions"><button class="button button-light previous-step" type="button">ویرایش اطلاعات <span>→</span></button><span class="secure-note">بدون پرداخت آنلاین</span><button class="button button-dark" id="confirmBooking" type="button">نمایش رسید آزمایشی <span>✓</span></button></div>
+            </section>
+            <section class="wizard-panel success-panel" data-step="5" hidden>
+              <span class="success-mark">✓</span><span class="eyebrow">پیش‌نمایش آماده شد</span><h2>ممنون، <span id="successName"></span></h2><p>جزئیات انتخابت روی این دستگاه نمایش داده شد. برای نوبت واقعی، با سالن تماس بگیر.</p><div class="review-card" id="successCard"></div><div class="success-actions"><a class="button button-dark" href="tel:02188991234">تماس با سالن <span>↗</span></a><button class="button button-light" id="restartBooking" type="button">رزرو دوباره <span>↻</span></button></div><small class="sample-note">شمارهٔ تماس و اطلاعات سالن فعلاً نمونه هستند.</small>
+            </section>
+          </form>
+        </div>
+
+        <aside class="booking-aside"><div class="summary-card"><div class="summary-top"><span class="summary-symbol">هـ</span><div><strong>خلاصهٔ انتخاب تو</strong><small>در هر مرحله به‌روز می‌شود</small></div></div><div class="summary-empty" id="summaryEmpty"><span>۰۱</span><p>با انتخاب خدمت، خلاصهٔ نوبتت اینجا نمایش داده می‌شود.</p></div><div class="summary-data" id="summaryData" hidden><div><span>خدمت</span><strong id="sumService">—</strong></div><div><span>زمان تقریبی</span><strong id="sumDuration">—</strong></div><div><span>روز و ساعت</span><strong id="sumDate">انتخاب نشده</strong></div><div class="summary-total"><span>مبلغ</span><strong id="sumPrice">—</strong></div></div><div class="summary-bottom"><span class="summary-check">✓</span><p>انتخاب‌ها تا پایان این صفحه نگه داشته می‌شوند.</p></div></div><div class="help-card"><span>نیاز به راهنمایی داری؟</span><a href="tel:02188991234">۰۲۱-۸۸۹۹۱۲۳۴ <b>←</b></a><small>تماس در ساعات کاری سالن · شمارهٔ نمونه</small></div></aside>
+      </div>
+    </section>
+    <p class="booking-footnote wrap">قیمت‌ها، ساعت‌های آزاد، نشانی و شمارهٔ تماس در این نسخه نمونه‌اند و باید با اطلاعات واقعی سالن جایگزین شوند.</p>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="index.html"><span class="brand-mark">هـ</span><span><strong>هنر جو</strong><small>آرایشگاه مردانه</small></span></a><p>با حوصله، با هنر، برای تو.</p><a href="index.html">بازگشت به صفحهٔ اصلی ↑</a><small>© ۱۴۰۵ هنر جو</small></div></footer>
+  <script src="app.js"></script><script src="booking.js"></script>
+</body>
+</html>
