@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103b2d"><meta name="description" content="رزرو آنلاین صندلی در آموزشگاه آرایش و پیرایش مردانه هنر جو؛ انتخاب صندلی، زمان مراجعه و ثبت نوبت در چند قدم.">
+  <title>هنر جو | رزرو نوبت آرایشگاه</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="sparkle">✦</span> اولین رزروته؟ <b>۱۰٪ تخفیف</b> با کد <span class="code">HONAR10</span><button aria-label="بستن" id="closeBanner">×</button></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="هنر جو، صفحه اصلی"><span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 34 30 9m-5 29L39 17M10 34c-3 3-8 0-6-4s7-2 6 4Zm20-25c3-3 8 0 6 4s-7 2-6-4ZM6 12l26 25m-6-24 15 16M6 12c-3-3 0-8 4-6s2 7-4 6Zm35 17c3 3 0 8-4 6s-2-7 4-6Z"/></svg></span><span><strong>هنر جو</strong><small>آموزشگاه تخصصی زیبایی</small></span></a>
+    <nav><a href="#booking">رزرو نوبت</a><a href="#services">خدمات</a><a href="#about">درباره ما</a><a href="#contact">تماس با ما</a></nav>
+    <a class="call-link" href="tel:02188991234"><span class="phone-icon">⌕</span><span>پشتیبانی تلفنی<small>۰۲۱-۸۸۹۹۱۲۳۴</small></span></a>
+    <button class="menu-toggle" aria-label="بازکردن منو">☰</button>
+  </header>
+  <main id="home">
+    <section class="hero" id="about">
+      <div class="hero-photo"></div><div class="hero-shade"></div>
+      <div class="hero-copy"><div class="eyebrow"><i></i> هنرِ آراستگی، از همین‌جا شروع می‌شود</div><h1>وقتشه یه<br><em>تغییرِ حسابی</em><br>رو تجربه کنی.</h1><p>نوبتت رو آنلاین رزرو کن، صندلی دلخواهت رو انتخاب کن و با خیال راحت بیا. ما منتظرتیم.</p><a class="hero-btn" href="#booking">رزرو نوبت من <span>←</span></a><div class="hero-social"><div class="avatars"><b>م</b><b>ع</b><b>ر</b><b>+</b></div><span><strong>بیش از ۲٬۴۰۰ نفر</strong><small>به هنر ما اعتماد کردند</small></span><div class="rating">★★★★★ <small>۴.۹ از ۵</small></div></div></div>
+      <div class="hero-stamp"><span>EST.</span><strong>۱۳۹۴</strong><small>TEHRAN · IRAN</small></div>
+      <div class="hero-note"><span class="note-line"></span><span>یک تجربه متفاوت<br><b>برای آقایان خاص‌پسند</b></span></div>
+    </section>
+    <section class="booking-wrap" id="booking">
+      <div class="booking-intro"><div><span class="eyebrow dark"><i></i> رزرو آنلاین</span><h2>نوبتت رو <em>خودت بساز</em></h2><p>فقط سه قدم تا یه تجربه درجه‌یک فاصله داری.</p></div><div class="secure"><span>✧</span> رزرو سریع و مطمئن</div></div>
+      <div class="steps"><div class="step active" data-step="1"><span>۱</span><div><b>انتخاب صندلی</b><small>صندلی دلخواهت</small></div></div><i></i><div class="step" data-step="2"><span>۲</span><div><b>انتخاب زمان</b><small>روز و ساعت مراجعه</small></div></div><i></i><div class="step" data-step="3"><span>۳</span><div><b>تأیید نهایی</b><small>ثبت اطلاعات</small></div></div></div>
+      <div class="booking-grid">
+        <div class="selection-panel">
+          <div class="panel-heading"><div class="panel-icon">♧</div><div><h3 id="panelTitle">صندلی‌تو انتخاب کن</h3><p id="panelSubtitle">روی یکی از صندلی‌های سبز کلیک کن تا مال تو بشه.</p></div><span class="live"><i></i> به‌روز</span></div>
+          <div class="salon"><div class="salon-top"><span>آموزشگاه هنر جو</span><span>نمای بالا · سالن اصلی</span></div><div class="salon-plant plant-a">❋</div><div class="salon-plant plant-b">❋</div><div class="seat-grid" id="seatGrid"></div><div class="salon-bottom"><span>ورودی سالن</span><span class="door">▱</span></div></div>
+          <div class="legend"><span><i class="available"></i> آزاد</span><span><i class="selected"></i> انتخاب تو</span><span><i class="busy"></i> رزرو شده</span></div>
+          <div class="panel-nav"><button class="text-btn" id="backBtn" disabled>→ بازگشت</button><button class="primary-btn" id="nextBtn" disabled>انتخاب زمان <span>←</span></button></div>
+        </div>
+        <aside class="summary"><div class="summary-head"><span>✧</span><h3>خلاصه رزرو</h3><small>تا اینجا انتخاب کردی</small></div><div class="summary-body"><div class="summary-shop"><div class="shop-thumb">♔</div><span><b>آموزشگاه آرایش مردانه هنر جو</b><small>تهران، خیابان ولیعصر</small></span></div><div class="summary-row"><span>خدمت</span><b>اصلاح و استایل مو</b></div><div class="summary-row"><span>صندلی</span><b id="sumSeat" class="muted">انتخاب نشده</b></div><div class="summary-row"><span>تاریخ و ساعت</span><b id="sumTime" class="muted">انتخاب نشده</b></div><div class="summary-total"><span>هزینه خدمات</span><b>۲۸۰٬۰۰۰ <small>تومان</small></b></div><div class="summary-help">◎ <span>پرداخت بعد از دریافت خدمات در محل</span></div><button class="confirm-btn" id="confirmBtn" disabled>ثبت و تأیید نوبت <span>✓</span></button><div class="cancel-note">رزروت رایگانه · لغو تا ۲ ساعت قبل</div></div></aside>
+      </div>
+    </section>
+    <section class="services" id="services"><div class="section-top"><div><span class="eyebrow dark"><i></i> خدمات ما</span><h2>جزئیات کوچیک، <em>تفاوت بزرگ</em></h2></div><a href="#booking">همه خدمات <span>←</span></a></div><div class="service-grid"><article><span class="service-num">۰۱</span><div class="service-symbol">✂</div><h3>اصلاح و استایل مو</h3><p>کوتاهی حرفه‌ای متناسب با فرم چهره و سلیقه تو.</p><b>از ۲۸۰٬۰۰۰ تومان</b></article><article><span class="service-num">۰۲</span><div class="service-symbol">◉</div><h3>اصلاح ریش و صورت</h3><p>فرم‌دهی دقیق با حوله گرم و محصولات تخصصی.</p><b>از ۱۸۰٬۰۰۰ تومان</b></article><article><span class="service-num">۰۳</span><div class="service-symbol">✧</div><h3>پکیج کامل آقایان</h3><p>یک رسیدگی کامل؛ از مو تا ریش، با خیال راحت.</p><b>از ۴۲۰٬۰۰۰ تومان</b></article></div></section>
+    <section class="quote"><span>“</span><p>استایل خوب از جایی شروع می‌شه که تو خودت رو<br>به دست آدم‌های درست می‌سپری.</p><small>— تیم هنر جو</small></section>
+  </main>
+  <footer id="contact"><a class="brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 48 48"><path d="M10 34 30 9m-5 29L39 17M10 34c-3 3-8 0-6-4s7-2 6 4Zm20-25c3-3 8 0 6 4s-7 2-6-4ZM6 12l26 25m-6-24 15 16M6 12c-3-3 0-8 4-6s2 7-4 6Zm35 17c3 3 0 8-4 6s-2-7 4-6Z"/></svg></span><span><strong>هنر جو</strong><small>آموزشگاه تخصصی زیبایی</small></span></a><p>با حوصله، با هنر، برای تو.</p><span>© ۱۴۰۵ · تمامی حقوق محفوظ است</span></footer>
+  <div class="modal" id="modal" aria-hidden="true"><div class="modal-card"><button class="modal-close" id="modalClose">×</button><div class="success-mark">✓</div><span class="eyebrow dark"><i></i> همه‌چی آماده‌ست</span><h2>نوبتت ثبت شد!</h2><p id="successText"></p><div class="ticket"><span>کد پیگیری</span><b id="ticketCode"></b></div><button class="primary-btn" id="doneBtn">عالیه، ممنون <span>✓</span></button></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body></html>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+<defs>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#d8c8a9"/><stop offset=".5" stop-color="#b3a17f"/><stop offset="1" stop-color="#78684f"/></linearGradient>
+ <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#8f8065"/><stop offset="1" stop-color="#34382d"/></linearGradient>
+ <linearGradient id="chair" x2="1" y2="1"><stop stop-color="#4e6454"/><stop offset=".38" stop-color="#172b21"/><stop offset=".73" stop-color="#263b2c"/><stop offset="1" stop-color="#101c16"/></linearGradient>
+ <linearGradient id="gold" x2="1"><stop stop-color="#806439"/><stop offset=".52" stop-color="#e7d2a4"/><stop offset="1" stop-color="#806439"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fff5d9" stop-opacity=".8"/><stop offset="1" stop-color="#e5d5af" stop-opacity="0"/></radialGradient>
+ <pattern id="wallpaper" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 0H24M0 0V24" stroke="#fff" stroke-opacity=".05"/></pattern>
+ <filter id="shadow" x="-.4" y="-.3" width="1.8" height="2"><feGaussianBlur stdDeviation="20"/></filter>
+</defs>
+<path fill="url(#wall)" d="M0 0h1600v580H0z"/><path fill="url(#wallpaper)" d="M0 0h1600v580H0z"/>
+<ellipse cx="345" cy="210" rx="400" ry="290" fill="url(#glow)"/><ellipse cx="1090" cy="180" rx="390" ry="300" fill="url(#glow)" opacity=".7"/>
+<!-- paneled mirrors -->
+<g opacity=".92"><rect x="92" y="62" width="330" height="372" rx="160" fill="#584c39"/><rect x="108" y="77" width="298" height="343" rx="148" fill="url(#gold)"/><rect x="117" y="86" width="280" height="327" rx="140" fill="#253a2e"/><rect x="129" y="98" width="256" height="302" rx="128" fill="#ceb990"/><path d="M143 114h228v259H143z" fill="#7f8a76"/><path d="M153 124h208v237H153z" fill="#bdc1ad"/><path d="M159 217h196v144H159z" fill="#827a65"/><path d="M253 125v236" stroke="#eadcbf" stroke-width="7"/><path d="M167 334c32-24 45-60 85-53 28 5 28 48 55 50 28 2 35-31 57-41v71H167z" fill="#4e5947"/><path d="M164 196h190" stroke="#fff4d7" stroke-opacity=".3" stroke-width="5"/></g>
+<g opacity=".75"><rect x="1040" y="55" width="344" height="380" rx="170" fill="#665740"/><rect x="1055" y="70" width="314" height="350" rx="155" fill="url(#gold)"/><rect x="1065" y="81" width="294" height="328" rx="145" fill="#293c2e"/><rect x="1079" y="96" width="266" height="298" rx="132" fill="#b8ad91"/><rect x="1090" y="107" width="244" height="276" rx="120" fill="#9ca38b"/><path d="M1097 260h230v123h-230z" fill="#655f4c"/><path d="M1097 350c45-50 54-75 95-53 22 12 18 39 44 42 30 3 47-34 91-56v100h-230z" fill="#43503e"/><path d="M1211 107v276" stroke="#f0e3c8" stroke-width="7"/></g>
+<!-- shelving -->
+<path d="M0 465h1600v30H0z" fill="#493d2b"/><path d="M0 458h1600v9H0z" fill="url(#gold)"/><g fill="#263c2f"><path d="M515 335h155v120H515z"/><path d="M700 360h132v95H700z"/><path d="M870 326h142v129H870z"/></g><g fill="#d8c99e"><path d="M540 358h24v70h-24zm45-10h28v80h-28zm51 19h22v61h-22zm83 13h24v53h-24zm49-8h28v61h-28zm68-20h24v83h-24zm49 11h24v72h-24z"/></g>
+<path fill="url(#floor)" d="M0 495h1600v405H0z"/><path d="M0 513h1600M0 575h1600M0 654h1600M0 753h1600M0 867h1600" stroke="#ddc99c" stroke-opacity=".13" stroke-width="3"/><path d="M160 495 10 900m420-405L270 900m420-405L610 900m420-405L950 900m420-405L1290 900m280-405 210 405" stroke="#ddc99c" stroke-opacity=".11" stroke-width="3"/>
+<!-- chair shadow -->
+<ellipse cx="785" cy="756" rx="270" ry="82" fill="#111812" opacity=".55" filter="url(#shadow)"/>
+<!-- barber chair silhouette, left-of-center -->
+<g transform="translate(510 190)">
+ <path d="M228 455h170l40 185H176z" fill="#18261d" stroke="url(#gold)" stroke-width="10"/>
+ <path d="M200 634h210l38 29H162z" fill="#0e1913"/><path d="M303 640v95m-82 5h162" stroke="url(#gold)" stroke-width="15" stroke-linecap="round"/>
+ <path d="M178 307q0-30 30-30h193q28 0 28 30v170q0 30-30 30H198q-20 0-20-28z" fill="url(#chair)" stroke="#a98850" stroke-width="7"/>
+ <path d="M199 325q0-19 20-19h170q18 0 18 20v126q0 19-19 19H219q-20 0-20-20z" fill="#283b2d" stroke="#667356" stroke-width="5"/>
+ <path d="M184 283 205 133q8-44 49-44h103q40 0 48 43l26 151-53 27H229z" fill="url(#chair)" stroke="#b8995c" stroke-width="8"/>
+ <path d="M220 258 236 144q5-22 25-22h89q20 0 24 22l21 114-42 20h-94z" fill="#354b38" stroke="#758065" stroke-width="4"/>
+ <path d="M239 140h116m-122 17h126" stroke="#d5bd84" stroke-opacity=".34" stroke-width="4"/>
+ <path d="M152 320h30v118h-30q-27 0-27-25v-65q0-28 27-28zm274 0h30q27 0 27 28v65q0 25-27 25h-30z" fill="#19261d" stroke="#b49659" stroke-width="6"/>
+ <path d="M177 358h-70m347 0h70" stroke="#b49659" stroke-width="10" stroke-linecap="round"/><circle cx="109" cy="358" r="17" fill="#18261d" stroke="#d3b978" stroke-width="6"/><circle cx="524" cy="358" r="17" fill="#18261d" stroke="#d3b978" stroke-width="6"/>
+ <path d="M234 474h125" stroke="#ead9ac" stroke-opacity=".45" stroke-width="3"/>
+</g>
+<!-- leafy plants -->
+<g fill="#294332" stroke="#738063" stroke-width="4" opacity=".95"><path d="M42 582q5-186 51-252 32 92-11 258m-3-43q-38-123-24-180 58 65 37 182m55 35q-18-130 17-207 44 94 3 211m-1-44q-3-120 34-170 31 85-12 186"/><path d="M1400 586q4-192 51-264 35 96-10 270m-1-52q-45-134-28-184 61 74 40 190m49 40q-17-139 18-214 46 100 4 218m-3-45q-4-128 35-184 36 90-13 197"/></g><path d="M32 666h205v86q-100 44-205 0zM1385 664h202v87q-104 43-202 0z" fill="#6a4a2b"/><path d="M45 690h180m1170 0h170" stroke="#ccac70" stroke-width="5" opacity=".6"/>
+<rect width="1600" height="900" fill="#12281d" fill-opacity=".14"/>
+</svg>
