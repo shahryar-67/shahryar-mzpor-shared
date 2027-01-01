@@ -24,7 +24,7 @@ document.querySelectorAll('.main-nav a').forEach(link => link.addEventListener('
 }));
 document.querySelectorAll('.service-select').forEach(button => button.addEventListener('click', () => {
   $('#serviceSelect').value = button.dataset.service;
-  $('#booking').scrollIntoView({behavior: 'smooth', block: 'start'});
+  $('#booking').scrollIntoView({behavior: 'auto', block: 'start'});
   $('#serviceSelect').focus({preventScroll: true});
 }));
 
